@@ -67,7 +67,7 @@ Please note that not all repositories may be open for external contributions.
 
 ## 📫 Get in Touch
 
-- Website: https://www.cosmospumps.com *(if applicable)*  
+- Website: https://www.cosmospumps.com
 - For business or technical inquiries, please reach out through official company channels.
 
 ---
